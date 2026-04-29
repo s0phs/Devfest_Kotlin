@@ -1,0 +1,43 @@
+package br.com.sophia.devfest.data
+
+import br.com.sophia.devfest.model.Talk
+import br.com.sophia.devfest.model.TalkCategory
+
+val devFestTalks = listOf(
+
+    Talk(
+        id = 1,
+        title = "Jetpack Compose e o Futuro das UIs Android",
+        speaker = "Heider Lopes",
+        time = "10:00",
+        description = "Como o Jetpack Compose está mudando a forma como desenvolvemos interfaces para Android.",
+        category = TalkCategory.ANDROID
+    ),
+
+    Talk(
+        id = 2,
+        title = "SwiftUI: Interfaces com Menos Código",
+        speaker = "Eric Brito",
+        time = "11:00",
+        description = "Como o SwiftUI tem revolucionado o desenvolvimento de interfaces no ecossistema Apple.",
+        category = TalkCategory.IOS
+    ),
+
+    Talk(
+        id = 3,
+        title = "Flutter Clean Architecture na Prática",
+        speaker = "Ricardo Ogliari",
+        time = "12:00",
+        description = "Uma introdução prática à arquitetura limpa com Flutter e Dart.",
+        category = TalkCategory.FLUTTER
+    ),
+
+    Talk(
+        id = 4,
+        title = "Integração Flutter com Plataformas Nativas",
+        speaker = "Heider Lopes",
+        time = "13:00",
+        description = "Utilizando Platform Channels para acessar recursos Android e iOS no Flutter.",
+        category = TalkCategory.FLUTTER
+    )
+)
